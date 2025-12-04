@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "32632607450",
+    "firebase_url": "https://chambeaya-17468-default-rtdb.firebaseio.com",
+    "project_id": "chambeaya-17468",
+    "storage_bucket": "chambeaya-17468.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32632607450:android:2c6da407f7382199c38be3",
+        "android_client_info": {
+          "package_name": "com.example.chambeaya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoKo9Flh0-DUnJbpb5t8BYWIDn6-NuuUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

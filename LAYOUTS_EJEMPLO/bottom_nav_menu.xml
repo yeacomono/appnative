@@ -1,0 +1,24 @@
+<!-- 
+    bottom_nav_menu.xml
+    Menú de navegación inferior
+    
+    Semana 5: BottomNavigationView
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/nav_requests"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Solicitudes" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Perfil" />
+
+</menu>

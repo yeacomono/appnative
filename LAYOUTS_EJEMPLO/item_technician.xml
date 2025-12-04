@@ -1,0 +1,110 @@
+<!-- 
+    item_technician.xml
+    Item de RecyclerView con CardView
+    
+    Semana 6: CardView con Material Design
+-->
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="12dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Foto de perfil -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_technician_photo"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_launcher"
+            app:shapeAppearanceOverlay="@style/CircleImageView"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Nombre -->
+        <TextView
+            android:id="@+id/tv_technician_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Juan Pérez"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="@id/iv_technician_photo"
+            app:layout_constraintStart_toEndOf="@id/iv_technician_photo"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Especialidad -->
+        <TextView
+            android:id="@+id/tv_technician_specialty"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:text="Electricista"
+            android:textSize="14sp"
+            android:textColor="?attr/colorPrimary"
+            app:layout_constraintTop_toBottomOf="@id/tv_technician_name"
+            app:layout_constraintStart_toEndOf="@id/iv_technician_photo"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Rating -->
+        <TextView
+            android:id="@+id/tv_technician_rating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:text="★ 4.5"
+            android:textSize="14sp"
+            app:layout_constraintTop_toBottomOf="@id/tv_technician_specialty"
+            app:layout_constraintStart_toEndOf="@id/iv_technician_photo" />
+
+        <!-- Número de reseñas -->
+        <TextView
+            android:id="@+id/tv_technician_reviews"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="(23 reseñas)"
+            android:textSize="12sp"
+            android:textColor="@android:color/darker_gray"
+            app:layout_constraintTop_toTopOf="@id/tv_technician_rating"
+            app:layout_constraintBottom_toBottomOf="@id/tv_technician_rating"
+            app:layout_constraintStart_toEndOf="@id/tv_technician_rating" />
+
+        <!-- Tarifa -->
+        <TextView
+            android:id="@+id/tv_technician_rate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="S/ 50/hora"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="?attr/colorSecondary"
+            app:layout_constraintTop_toBottomOf="@id/iv_technician_photo"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Botón Contactar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_contact"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contactar"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            app:layout_constraintTop_toTopOf="@id/tv_technician_rate"
+            app:layout_constraintBottom_toBottomOf="@id/tv_technician_rate"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

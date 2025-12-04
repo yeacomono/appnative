@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- SEMANA 9: Permisos para GPS -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- SEMANA 12: Permisos para Firebase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- SEMANA 13: Permisos para OSMDroid (OpenStreetMap) -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    
+    <!-- SEMANA 10: Permisos para notificaciones -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    
+    <application
+        android:name=".ChambeaYAApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ChambeaYA">
+        
+        <!-- SEMANA 4: LoginActivity como launcher (inicio de la app) -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ChambeaYA">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ChambeaYA" />
+        
+        <!-- SEMANA 2: MainActivity con Fragments -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ChambeaYA" />
+        
+        <!-- SEMANA 13: TechnicianDetailActivity con Google Maps -->
+        <activity
+            android:name=".activities.TechnicianDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ChambeaYA" />
+        
+        <!-- SEMANA 9: RequestServiceActivity con GPS -->
+        <activity
+            android:name=".activities.RequestServiceActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ChambeaYA" />
+
+        <!-- Activity para dejar reseñas -->
+        <activity
+            android:name=".activities.SubmitReviewActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ChambeaYA" />
+
+        <!-- SEMANA 10: Service en background para notificaciones -->
+        <service
+            android:name=".services.NotificationService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+    </application>
+
+</manifest>
